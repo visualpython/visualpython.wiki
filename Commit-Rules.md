@@ -1,9 +1,10 @@
 1. Check Issue number or Create Issue before changing.
- - go to **Issues** tab
+    - go to **Issues** tab
 
 2. Change Files on repository (Codes or Docs)
 
 3. Commit with appropriate message
+    
     **Rules:**
     1. Get Issue number (ex. #9)
     2. Write commit message before commit
