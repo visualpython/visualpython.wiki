@@ -1,5 +1,5 @@
 1. Check Issue number or Create Issue before changing.
-    - go to **Issues** tab
+    - go to **[Issues](https://github.com/visualpython/visualpython/issues)** tab
 
 2. Change Files on repository (Codes or Docs)
 
