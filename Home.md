@@ -1,4 +1,4 @@
-# Welcome to the visualpython wiki!
+# Welcome to the visualpython wiki! 🥰
 
 # For contributers
 ## Code structure? - [visualpython code review](https://www.notion.so/visualpython-code-review-85c0274ff7564747bb8e8d77909fc8b7)
