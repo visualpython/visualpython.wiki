@@ -1,7 +1,8 @@
 # Welcome to the visualpython wiki! 🥰
 
 # For contributers
-## Mainly used branches
+## Check Git workflow
+### Mainly used branches
 
 - main
 - devops
@@ -13,7 +14,7 @@
     After the release of new version, it will be pushed to release branch
     
 
-## Workflow details
+### Workflow details
 
 1. **Fork** visualpython repository as your remote repository
     
@@ -130,7 +131,7 @@
         
         ( exit this screen with :q)
         
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fa9f626c-94e8-49cd-b008-5a97456e7bd4/Untitled.png)
+        ![image](https://user-images.githubusercontent.com/83636412/229453885-87165ae2-8916-46ed-ab04-1bc400cffe7f.png)
         
     3. reset that rebase
         
